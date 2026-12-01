@@ -1,0 +1,27 @@
+#=============================================================================
+# RISC-V RV32I SoC - .gitignore
+#=============================================================================
+
+# Compiled simulation binaries
+*.vvp
+*.out
+*.exe
+
+# Simulation waveform dumps (regenerated via 'make all')
+*.vcd
+*.saif
+*.vpd
+
+# Simulation and temporary logs
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS and Editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
